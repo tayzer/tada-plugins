@@ -4,8 +4,8 @@
     {
       "name": "tada",
       "source": {
-        "source": "local",
-        "path": "./"
+        "path": "./",
+        "source": "local"
       },
       "policy": {
         "installation": "AVAILABLE",
